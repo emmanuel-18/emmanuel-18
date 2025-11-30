@@ -3,7 +3,7 @@
 </p>
 
 # Hi, I'm Emmanuel Generale 👋
-**AI/ML Engineer | Robotics & IoT Enthusiast | Data Wizard**  
+** Electronics Engineer & Technician | AI/ML Engineer | Robotics & IoT Enthusiast | DataScience **  
 
 Passionate about building intelligent systems, deploying AI solutions, and integrating ML with IoT and embedded devices.  
 I love turning data into insights, automating processes, and exploring emerging tech.
@@ -32,17 +32,7 @@ I love turning data into insights, automating processes, and exploring emerging 
 
 ---
 
-## 📂 Featured Projects
-| Project | Description | Tech |
-|---------|-------------|------|
-| House Price Prediction | Regression model predicting real estate prices | Python, Pandas, Scikit-learn |
-| Medical Insurance Cost Prediction | ML pipeline for predicting medical costs | TensorFlow, Pandas |
-| UAV Sensor Automation | IoT & embedded systems integration for UAV flight control | Arduino, MPLABX IDE, Sensors |
-| n8n Automation Scripts | Workflow automation for data pipelines | Python, n8n, FAST API |
 
-*(You can replace with project screenshots later for more visual impact.)*
-
----
 
 ## 📈 GitHub Stats
 
@@ -54,5 +44,5 @@ I love turning data into insights, automating processes, and exploring emerging 
 ---
 
 ## 📫 Connect with Me
-- LinkedIn: [Emmanuel Generale](https://www.linkedin.com/in/your-link)  
-- Email: your.email@example.com
+- LinkedIn: [Emmanuel Generale]([https://www.linkedin.com/in/your-link](https://www.linkedin.com/in/emmanuel-generale))  
+- Email: emmanuel.generale118@gmail.com
