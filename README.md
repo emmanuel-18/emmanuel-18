@@ -1,48 +1,188 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/L05HgB2h6qICDs5Sms/giphy.gif" width="400"/>
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="500"/>
 </p>
 
-# Hi, I'm Emmanuel Generale 👋
-** Electronics Engineer & Technician | AI/ML Engineer | Robotics & IoT Enthusiast | DataScience **  
+<h1 align="center">Hi, I'm Emmanuel Generale 👋</h1>
 
-Passionate about building intelligent systems, deploying AI solutions, and integrating ML with IoT and embedded devices.  
-I love turning data into insights, automating processes, and exploring emerging tech.
-
----
-
-## 💻 Tech Stack
-
-| Programming | Data & AI/ML | Tools & IDEs | Embedded & IoT |
-|-------------|--------------|--------------|----------------|
-| ![Python](https://img.shields.io/badge/-Python-3670A0?style=for-the-badge&logo=python&logoColor=white) | ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) | ![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) | ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white) |
-| ![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) | ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) | ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white) | ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) |
-| ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) | ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) | ![IoT](https://img.shields.io/badge/-IoT-00BCD4?style=for-the-badge&logo=iot&logoColor=white) |
-| Python3 | Matplotlib | Jupyter | MPLABX IDE |
-| HTML | Altair | Google Colab | n8n |
-| CSS | Plotly | Streamlit | FAST API |
-| MySQL | Scikit-learn | | |
-
----
-
-## 🎯 Focus Areas
-- AI/ML & Data Science  
-- Robotics & Embedded Systems  
-- IoT & Edge Computing  
-- Deploying ML solutions with APIs & automation
-
----
-
-
-
-## 📈 GitHub Stats
+<h3 align="center">
+AI Engineer | Software Developer | Intelligent Systems & Automation
+</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YourUsername&show_icons=true&theme=radical" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YourUsername&layout=compact&theme=radical" />
+  <a href="https://www.linkedin.com/in/emmanuel-generale">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:emmanuel.generale118@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-## 📫 Connect with Me
-- LinkedIn: [Emmanuel Generale]([https://www.linkedin.com/in/your-link](https://www.linkedin.com/in/emmanuel-generale))  
-- Email: emmanuel.generale118@gmail.com
+## 👨‍💻 About Me
+
+I'm an **Electronics Engineer & Technician** with a growing focus on **AI engineering, software development, intelligent systems, and automation**.
+
+I'm passionate about building intelligent systems, deploying AI solutions, and integrating software with real-world applications. I enjoy working across the stack — from **AI/ML models and local LLMs to APIs, databases, web applications, automation workflows, and infrastructure**.
+
+I love turning data into insights, automating processes, solving practical business problems, and exploring emerging technologies.
+
+My engineering background in **electronics, embedded systems, and IoT** also gives me an interest in connecting intelligent software with physical systems and edge technologies.
+
+---
+
+## 🚀 What I Work With
+
+### 🤖 AI / Machine Learning
+
+* Artificial Intelligence & Machine Learning
+* Large Language Models (LLMs)
+* Generative AI
+* Retrieval-Augmented Generation (RAG)
+* AI Agents & Intelligent Assistants
+* Local / Private AI
+* Model inference & AI application integration
+* PyTorch
+* CUDA
+* Ollama
+* LangChain
+* Qdrant
+
+### 🧠 AI Applications & Automation
+
+* AI-powered business applications
+* Intelligent process automation
+* AI assistants and knowledge systems
+* Workflow automation
+* AI-enabled APIs and services
+* MCP / Model Context Protocol
+* Playwright automation
+* Local AI infrastructure
+
+### 💻 Software Development
+
+**Languages**
+
+* Python
+* TypeScript
+* JavaScript
+* SQL
+
+**Backend**
+
+* FastAPI
+* Uvicorn
+* SQLAlchemy
+* Alembic
+* Celery
+* Redis
+
+**Frontend**
+
+* React
+* Next.js
+* Tailwind CSS
+
+**Databases & Data**
+
+* PostgreSQL
+* Qdrant
+* Redis
+* SQLAlchemy
+
+### 🏗️ DevOps & Infrastructure
+
+* Docker
+* Docker Compose
+* Caddy
+* MinIO
+* GitHub Actions
+* GPU-accelerated AI workloads
+* Local / on-premise deployments
+
+### 🎙️ Speech & Voice AI
+
+* OpenVoice
+* MeloTTS
+* Text-to-Speech systems
+* Voice AI experimentation
+* Audio processing & AI-assisted voice applications
+
+### ⚙️ Engineering & Embedded Systems
+
+My electronics engineering background continues to influence the way I approach software and AI:
+
+* Electronics & hardware
+* Embedded systems
+* Microcontrollers
+* IoT
+* Edge technologies
+* Hardware-software integration
+* Automation systems
+
+---
+
+## 🎯 Current Focus
+
+I'm currently focused on building **practical, production-oriented AI systems** that combine intelligent models with reliable software engineering.
+
+Areas I'm particularly interested in:
+
+* 🧠 **LLM & Generative AI Applications**
+* 📚 **RAG & Knowledge Systems**
+* 🤖 **AI Agents & Intelligent Assistants**
+* ⚡ **AI Automation & Business Process Automation**
+* 🔒 **Local & Private AI**
+* 🏗️ **AI Backend & API Development**
+* 🌐 **AI-powered Web Applications**
+* 🎙️ **Voice & Speech AI**
+* 🖥️ **GPU-accelerated AI**
+* 🔌 **IoT, Embedded & Edge Intelligence**
+
+---
+
+## 🛠️ Technology Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,fastapi,postgres,redis,docker,githubactions,tailwind,git" />
+
+</p>
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=pytorch,sqlite,cpp,arduino,linux,nginx" />
+
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=emmanuel-18&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emmanuel-18&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+</p>
+
+---
+
+## 🔭 What I Enjoy Building
+
+> **Intelligent systems that solve real problems.**
+
+I enjoy taking an idea or manual process, understanding the underlying problem, and turning it into a practical software or AI solution.
+
+Whether it's an AI assistant, an automation workflow, a knowledge retrieval system, a backend service, or an intelligent application, I enjoy working across the layers required to make the system actually useful.
+
+---
+
+## 📫 Connect With Me
+
+* 💼 [LinkedIn](https://www.linkedin.com/in/emmanuel-generale)
+* 📧 [Email](mailto:emmanuel.generale118@gmail.com)
+
+---
+
+<p align="center">
+  <i>Building intelligent systems, one problem at a time.</i>
+</p>
